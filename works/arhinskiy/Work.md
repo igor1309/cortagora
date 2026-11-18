@@ -35,4 +35,5 @@ description: "Work scope for Архинский"
 - Project bible: `project/Библия Проекта.md`
 - Process/template: `process/ШАБЛОН ПЕРСОНАЖА.md`
 - Research: `research/`
+- Inspo: `inspo/`
 - Legacy: `sandbox/legacy/`
